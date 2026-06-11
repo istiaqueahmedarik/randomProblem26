@@ -1,0 +1,51 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /home/arik/miniforge3/bin/python3 (found version "3.13.12") found components: Interpreter
+-- Configuring done (0.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/arik/lidar_problem/build/mars_lidar_sim
+-- Install configuration: ""
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/launch
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/launch/sim.launch.py
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/urdf
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/urdf/rover.urdf.xacro
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/worlds
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/worlds/mars.sdf
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/models
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/models/mars_terrain
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/models/mars_terrain/model.sdf
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/models/mars_terrain/meshes
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/models/mars_terrain/meshes/mars_heightmap.png
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/models/mars_terrain/model.config
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/meshes
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/meshes/mars_heightmap.png
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/rviz
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/rviz/config.rviz
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/config
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/config/gz_bridge.yaml
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/ament_index/resource_index/package_run_dependencies/mars_lidar_sim
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/ament_index/resource_index/parent_prefix_path/mars_lidar_sim
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/environment/ament_prefix_path.sh
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/environment/ament_prefix_path.dsv
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/environment/path.sh
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/environment/path.dsv
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/local_setup.bash
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/local_setup.sh
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/local_setup.zsh
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/local_setup.dsv
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/package.dsv
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/ament_index/resource_index/packages/mars_lidar_sim
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/cmake/mars_lidar_simConfig.cmake
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/cmake/mars_lidar_simConfig-version.cmake
+-- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/package.xml

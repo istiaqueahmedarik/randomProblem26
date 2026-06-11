@@ -1,0 +1,54 @@
+{
+	"cmake" : 
+	{
+		"generator" : 
+		{
+			"multiConfig" : false,
+			"name" : "Unix Makefiles"
+		},
+		"paths" : 
+		{
+			"cmake" : "/home/arik/miniforge3/lib/python3.13/site-packages/cmake/data/bin/cmake",
+			"cpack" : "/home/arik/miniforge3/lib/python3.13/site-packages/cmake/data/bin/cpack",
+			"ctest" : "/home/arik/miniforge3/lib/python3.13/site-packages/cmake/data/bin/ctest",
+			"root" : "/home/arik/miniforge3/lib/python3.13/site-packages/cmake/data/share/cmake-4.1"
+		},
+		"version" : 
+		{
+			"isDirty" : false,
+			"major" : 4,
+			"minor" : 1,
+			"patch" : 3,
+			"string" : "4.1.3",
+			"suffix" : ""
+		}
+	},
+	"objects" : 
+	[
+		{
+			"jsonFile" : "codemodel-v2-3b4b406dc83feddf878e.json",
+			"kind" : "codemodel",
+			"version" : 
+			{
+				"major" : 2,
+				"minor" : 8
+			}
+		}
+	],
+	"reply" : 
+	{
+		"client-colcon-cmake" : 
+		{
+			"codemodel-v2" : 
+			{
+				"jsonFile" : "codemodel-v2-3b4b406dc83feddf878e.json",
+				"kind" : "codemodel",
+				"version" : 
+				{
+					"major" : 2,
+					"minor" : 8
+				}
+			}
+		}
+	}
+}

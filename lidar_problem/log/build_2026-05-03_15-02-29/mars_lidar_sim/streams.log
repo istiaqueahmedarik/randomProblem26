@@ -1,0 +1,42 @@
+[0.009s] Invoking command in '/home/arik/lidar_problem/build/mars_lidar_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/lidar_problem/build/mars_lidar_sim -- -j8 -l8
+[0.115s] Invoked command in '/home/arik/lidar_problem/build/mars_lidar_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/lidar_problem/build/mars_lidar_sim -- -j8 -l8
+[0.209s] Invoking command in '/home/arik/lidar_problem/build/mars_lidar_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/lidar_problem/build/mars_lidar_sim
+[0.305s] -- Install configuration: ""
+[0.305s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/launch
+[0.305s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/launch/sim.launch.py
+[0.305s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/urdf
+[0.305s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/urdf/rover.urdf.xacro
+[0.305s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/worlds
+[0.306s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/worlds/mars.sdf
+[0.306s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/models
+[0.306s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/models/mars_terrain
+[0.306s] -- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/models/mars_terrain/model.sdf
+[0.306s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/models/mars_terrain/meshes
+[0.306s] -- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/models/mars_terrain/meshes/mars_normal.png
+[0.306s] -- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/models/mars_terrain/meshes/mars_diffuse.png
+[0.306s] -- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/models/mars_terrain/meshes/mars_heightmap.png
+[0.306s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/models/mars_terrain/model.config
+[0.306s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/meshes
+[0.307s] -- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/meshes/mars_normal.png
+[0.307s] -- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/meshes/mars_diffuse.png
+[0.307s] -- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/meshes/mars_heightmap.png
+[0.307s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/rviz
+[0.307s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/rviz/config.rviz
+[0.307s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/config
+[0.307s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/config/gz_bridge.yaml
+[0.308s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/ament_index/resource_index/package_run_dependencies/mars_lidar_sim
+[0.308s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/ament_index/resource_index/parent_prefix_path/mars_lidar_sim
+[0.308s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/environment/ament_prefix_path.sh
+[0.308s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/environment/ament_prefix_path.dsv
+[0.308s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/environment/path.sh
+[0.309s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/environment/path.dsv
+[0.309s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/local_setup.bash
+[0.309s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/local_setup.sh
+[0.309s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/local_setup.zsh
+[0.309s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/local_setup.dsv
+[0.309s] -- Installing: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/package.dsv
+[0.309s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/ament_index/resource_index/packages/mars_lidar_sim
+[0.310s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/cmake/mars_lidar_simConfig.cmake
+[0.310s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/cmake/mars_lidar_simConfig-version.cmake
+[0.310s] -- Up-to-date: /home/arik/lidar_problem/install/mars_lidar_sim/share/mars_lidar_sim/package.xml
+[0.310s] Invoked command in '/home/arik/lidar_problem/build/mars_lidar_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/lidar_problem/build/mars_lidar_sim

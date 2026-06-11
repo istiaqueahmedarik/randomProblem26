@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/arik/lidar_problem/build/mars_lidar_sim/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
